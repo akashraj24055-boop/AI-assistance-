@@ -1,0 +1,12 @@
+{
+      "id": "./",
+        "name": "OPS! AI Assistant",
+          "short_name": "OPS!",
+            "start_url": "./",
+              "scope": "./",
+                "display": "standalone",
+                  "background_color": "#171025",
+                    "theme_color": "#171025",
+                      "description": "Your personal voice assistant."
+                      }
+}

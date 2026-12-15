@@ -1,53 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="theme-color" content="#171025">
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta name="theme-color" content="#050816">
 
-        <title>OPS! AI Assistant</title>
+                <title>OPS AI Assistant</title>
 
-          <link rel="manifest" href="manifest.json">
-            <link rel="stylesheet" href="style.css">
-            </head>
+                    <link rel="manifest" href="manifest.json">
+                        <link rel="stylesheet" href="style.css">
+                        </head>
 
-            <body>
+                        <body>
 
-              <main class="app">
+                            <main class="app">
 
-                  <p class="eyebrow">YOUR PERSONAL VOICE ASSISTANT</p>
+                                    <header>
+                                                <h1>OPS AI</h1>
+                                                            <p>YOUR PERSONAL AI ASSISTANT</p>
+                                                                        <span id="status">● SYSTEM ONLINE</span>
+                                                                                </header>
 
-                      <h1>OPS<span>!</span></h1>
+                                                                                        <section class="assistant">
+                                                                                                    <div class="core">
+                                                                                                                    <div class="core-inner">
+                                                                                                                                        <span>OPS</span>
+                                                                                                                                                        </div>
+                                                                                                                                                                    </div>
 
-                          <p id="status" class="status">
-                                Tap the microphone and speak
-                                    </p>
+                                                                                                                                                                                <h2>How can I help you?</h2>
+                                                                                                                                                                                            <p>Your intelligent assistant is ready.</p>
+                                                                                                                                                                                                    </section>
 
-                                        <button class="mic-button" onclick="listen()">
-                                              🎙
-                                                  </button>
+                                                                                                                                                                                                            <section class="chat-box">
+                                                                                                                                                                                                                        <div id="chat">
+                                                                                                                                                                                                                                        <div class="message bot">
+                                                                                                                                                                                                                                                            Hello! I am OPS. How can I assist you today?
+                                                                                                                                                                                                                                                                            </div>
+                                                                                                                                                                                                                                                                                        </div>
 
-                                                      <section id="output" class="output">
-                                                            Your conversation will appear here.
-                                                                </section>
+                                                                                                                                                                                                                                                                                                    <div class="controls">
+                                                                                                                                                                                                                                                                                                                    <input
+                                                                                                                                                                                                                                                                                                                                        type="text"
+                                                                                                                                                                                                                                                                                                                                                            id="userInput"
+                                                                                                                                                                                                                                                                                                                                                                                placeholder="Ask me anything..."
+                                                                                                                                                                                                                                                                                                                                                                                                >
 
-                                                                    <button class="stop-button" onclick="stopListening()">
-                                                                          Stop listening
-                                                                              </button>
+                                                                                                                                                                                                                                                                                                                                                                                                                <button id="sendBtn">SEND</button>
+                                                                                                                                                                                                                                                                                                                                                                                                                                <button id="micBtn">🎤</button>
+                                                                                                                                                                                                                                                                                                                                                                                                                                            </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    </section>
 
-                                                                                  <p class="note">
-                                                                                        Try saying: hello, time, date or help.
-                                                                                            </p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            <footer>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <p>OPS AI SYSTEM | VERSION 1.0</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                </footer>
 
-                                                                                              </main>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </main>
 
-                                                                                                <script src="script.js"></script>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <script src="script.js"></script>
 
-                                                                                                  <script>
-                                                                                                      if ("serviceWorker" in navigator) {
-                                                                                                            navigator.serviceWorker.register("./service-worker.js");
-                                                                                                                }
-                                                                                                                  </script>
-
-                                                                                                                  </body>
-                                                                                                                  </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </html>
