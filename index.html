@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="theme-color" content="#171025">
+
+        <title>OPS! AI Assistant</title>
+
+          <link rel="manifest" href="manifest.json">
+            <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+
+              <main class="app">
+
+                  <p class="eyebrow">YOUR PERSONAL VOICE ASSISTANT</p>
+
+                      <h1>OPS<span>!</span></h1>
+
+                          <p id="status" class="status">
+                                Tap the microphone and speak
+                                    </p>
+
+                                        <button class="mic-button" onclick="listen()">
+                                              🎙
+                                                  </button>
+
+                                                      <section id="output" class="output">
+                                                            Your conversation will appear here.
+                                                                </section>
+
+                                                                    <button class="stop-button" onclick="stopListening()">
+                                                                          Stop listening
+                                                                              </button>
+
+                                                                                  <p class="note">
+                                                                                        Try saying: hello, time, date or help.
+                                                                                            </p>
+
+                                                                                              </main>
+
+                                                                                                <script src="script.js"></script>
+
+                                                                                                  <script>
+                                                                                                      if ("serviceWorker" in navigator) {
+                                                                                                            navigator.serviceWorker.register("./service-worker.js");
+                                                                                                                }
+                                                                                                                  </script>
+
+                                                                                                                  </body>
+                                                                                                                  </html>
