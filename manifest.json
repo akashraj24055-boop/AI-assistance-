@@ -1,25 +1,27 @@
-
 {
-  "id": "./",
-    "name": "OPS! AI Assistant",
-      "short_name": "OPS",
-        "start_url": "./",
-          "scope": "./",
-            "display": "standalone",
-              "background_color": "#171025",
-                "theme_color": "#171025",
-                  "description": "Your personal voice assistant",
-                 "icons": [
-                      {
-                          "src": "icon-192.png",
-                              "sizes": "192x192",
-                                  "type": "image/png"
-                                    },
-                                      {
-                                          "src": "icon-512.png",
-                                              "sizes": "512x512",
-                                                  "type": "image/png"
-                                                    }
-                                                    ]
-                 
-                }
+    "id": "./",
+      "name": "OPS! AI Assistant",
+        "short_name": "OPS",
+          "start_url": "./",
+            "scope": "./",
+              "display": "standalone",
+                "background_color": "#171025",
+                  "theme_color": "#171025",
+                    "description": "Your personal voice assistant",
+                      "icons": [
+                          {
+                                "src": "icon-192.png",
+                                      "sizes": "192x192",
+                                            "type": "image/png"
+                                                },
+                                                    {
+                                                          "src": "icon-512.png",
+                                                                "sizes": "512x512",
+                                                                      "type": "image/png"
+                                                                          }
+                                                                            ]
+                                                                            }
+}
+
+              
+                    
